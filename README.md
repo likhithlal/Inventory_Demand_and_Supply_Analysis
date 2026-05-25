@@ -20,19 +20,13 @@ Key questions answered:
 ## 🗂️ Repository Structure
 
 ```
-📁 dataset/
-│   (excluded — see note below)
 📁 powerbi_file/
 │   └── sql_powerbi_project.pbix     ← Power BI report file
 📁 sqlserver_file/
 │   └── SQLQuery.sql                 ← All SQL queries used in the project
-📄 README.md
 📄 LICENSE
+📄 README.md
 ```
-
-> ⚠️ **Note:** The raw dataset (`dataset/`) is excluded from this repository to protect data privacy.
-
----
 
 ## 🗃️ Data Sources
 
